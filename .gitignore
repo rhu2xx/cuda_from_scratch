@@ -1,0 +1,31 @@
+# Build artifacts
+/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled object files and libraries
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dll
+*.exe
+
+# Generated compile commands
+compile_commands.json
+
+# CUDA temporary files
+*.cubin
+*.ptx
+
+# Editor backup and temp files
+*~
+#*#
+.DS_Store
+.vscode/
+
+# Logs
+*.log

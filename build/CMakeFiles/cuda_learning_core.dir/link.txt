@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcuda_learning_core.a CMakeFiles/cuda_learning_core.dir/src/matmul.cpp.o CMakeFiles/cuda_learning_core.dir/src/matmul.cu.o CMakeFiles/cuda_learning_core.dir/src/timer.cpp.o
+/usr/bin/ranlib libcuda_learning_core.a

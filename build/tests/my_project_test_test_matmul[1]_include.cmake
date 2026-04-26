@@ -1,0 +1,5 @@
+if(EXISTS "/home/huhu/my_inference_framework/cuda_learning/build/tests/my_project_test_test_matmul[1]_tests.cmake")
+  include("/home/huhu/my_inference_framework/cuda_learning/build/tests/my_project_test_test_matmul[1]_tests.cmake")
+else()
+  add_test(my_project_test_test_matmul_NOT_BUILT my_project_test_test_matmul_NOT_BUILT)
+endif()
