@@ -105,7 +105,8 @@ ctest --output-on-failure -j$(nproc)
 ```json
 {
   "files.associations": {
-    "*.cu": "cuda-cpp"
+    "*.cu": "cuda-cpp",
+    "*.cuh": "cuda-cpp",
   }
 }
 ```
